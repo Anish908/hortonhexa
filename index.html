@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8eee8" />
+    <meta name="description" content="A little flower-filled surprise, just for you." />
+    <title>A little surprise for you</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="experience" id="experience">
+      <section class="landing" id="landing" aria-label="A surprise gift">
+        <h1>A Little Something <span>For You</span></h1>
+        <button class="gift-button" id="gift-button" type="button" aria-label="Open your gift">
+          <span class="gift" aria-hidden="true">
+            <span class="gift__lid">
+              <span class="gift__bow gift__bow--left"></span>
+              <span class="gift__bow gift__bow--right"></span>
+              <span class="gift__ribbon"></span>
+            </span>
+            <span class="gift__box"><span class="gift__ribbon"></span></span>
+          </span>
+          <span class="tap-hint">Tap the gift to open</span>
+        </button>
+      </section>
+
+      <section class="reveal" id="reveal" aria-label="Birthday surprise" aria-hidden="true">
+        <div class="birthday-content">
+          <p class="birthday-kicker">A LITTLE SOMETHING FOR YOU</p>
+          <img class="top-rose" src="miss/rose1.png" alt="Rose decoration" aria-hidden="true" />
+          <div class="birthday-heading"><h2 class="birthday-title">FOR YOU <span>NOOB</span></h2><div class="little-boy" aria-hidden="true"><span class="boy-hair"></span><span class="boy-face"><i></i></span><span class="boy-body"></span><span class="boy-arm boy-arm--left"><i></i></span><span class="boy-arm boy-arm--right"><i></i></span><span class="boy-legs"></span></div></div>
+          <div class="picture-wrap"><img class="birthday-picture" src="miss/noob.png" alt="Birthday surprise picture for Nooob" /></div>
+          <h3 class="birthday-greeting">Happy Birthday Nooob</h3>
+          <button class="move-ahead" id="move-ahead" type="button">Move ahead <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+
+      <section class="cake-page" id="cake-page" aria-hidden="true" aria-label="Cake celebration">
+        <picture class="party-backdrop" aria-hidden="true">
+          <source media="(orientation: portrait)" srcset="birthday-party-portrait.jpg" />
+          <img src="birthday-party-landscape.jpg" alt="" />
+        </picture>
+        <div class="balloon-motion balloon-motion--left" aria-hidden="true"></div>
+        <div class="balloon-motion balloon-motion--right" aria-hidden="true"></div>
+        <div class="birthday-fireworks" aria-hidden="true"></div>
+        <div class="cake-content">
+          <h2 class="cake-title">Time to Cut the Cake!</h2>
+          <div class="knife-popup" id="knife-popup" role="status">
+            <div class="popup-arrow"></div>
+            <h3 id="popup-title">Pick up the knife</h3>
+            <p>Tap the knife to make it active, then drag it to the cake.</p>
+            
+          </div>
+          <div class="cake-stage">
+            <div class="cake" id="cake" aria-label="Birthday cake"><div class="cake-art" aria-hidden="true">
+                <span class="painted-flame" style="--x:30.85%; --wick:14.8%; --phase:-.2s; --out:.45s"></span>
+                <span class="painted-flame" style="--x:38.65%; --wick:10.4%; --phase:-.6s; --out:1s"></span>
+                <span class="painted-flame" style="--x:50.1%; --wick:7.1%; --phase:-.35s; --out:1.55s"></span>
+                <span class="painted-flame" style="--x:60.95%; --wick:10.55%; --phase:-.8s; --out:2.1s"></span>
+                <span class="painted-flame" style="--x:67.65%; --wick:14.8%; --phase:-.48s; --out:2.65s"></span>
+                <span class="cake-interior"></span>
+                <span class="cake-slice"><i class="slice-crumb"></i><i class="slice-frosting"></i></span>
+              </div></div>
+            <button class="knife" id="knife" type="button" aria-label="Pick up the cake knife">
+              <div class="knife__blade"></div>
+              <div class="knife__handle"></div>
+            </button>
+          </div>
+          <section class="balloon-game" hidden aria-labelledby="balloon-title">
+            <h2 id="balloon-title" class="cake-title" tabindex="-1">Pop the balloons</h2>
+            <div class="balloon-bunch">
+              <button style="--balloon:#e298ab" aria-label="Pop pink balloon"><span class="heart-letter">H</span></button>
+              <button style="--balloon:#b3bea1" aria-label="Pop sage balloon"><span class="heart-letter">I</span></button>
+              <button style="--balloon:#e5be77" aria-label="Pop golden balloon"><span class="heart-letter">N</span></button>
+              <button style="--balloon:#bf99b2" aria-label="Pop lilac balloon"><span class="heart-letter">A</span></button>
+            </div>
+            <blockquote class="hina-wish" hidden>May life spoil thee with happiness, my darling, though I intend to spoil thee a little more</blockquote>
+            <p class="pop-count" aria-live="polite"></p>
+          </section>
+          <p class="cake-message" id="cake-message" aria-live="polite"></p>
+        </div>
+      </section>
+
+
+
+      <audio id="birthday-song" src="miss/hb.mp3" preload="auto"></audio>
+      <div class="flower-field" id="flower-field" aria-hidden="true"></div>
+
+      <div class="curtain" id="curtain" aria-hidden="true">
+        <div class="curtain__panel curtain__panel--left"></div>
+        <div class="curtain__panel curtain__panel--right"></div>
+      </div>
+
+      <div class="sr-only" id="status" aria-live="polite"></div>
+    </main>
+      <section id="letter-stop" hidden aria-label="A letter from Weird">
+        <div class="mail-card">
+          <canvas id="envelope-art" width="720" height="460" aria-hidden="true"></canvas>
+          <button id="open-letter" type="button">Push to open</button>
+        </div>
+        <article id="birthday-letter" hidden tabindex="-1">
+          <h2>Dear Miss Hina,</h2>
+          <p>It feels rather unfair that I now have one year less to spend with you. But however many years lie ahead, my only wish is to keep you happy, no matter what life may bring.</p>
+          <p>May life give you a thousand reasons to smile, and should it ever run short, you know where to find me.</p>
+          <p>P.S. The world may celebrate you once a year. I find that rather insufficient.</p>
+          <p>With more affection than words could ever express,<br>WEIRD</p>
+        </article>
+        <button class="move-ahead" id="for-you-button" type="button" hidden>For YOU</button>
+        <figure id="for-you-card" hidden>
+          <img src="flower/for%20you.png" loading="lazy" alt="A birthday keepsake for Hina" />
+          <figcaption tabindex="-1">Thank You for being Exist</figcaption>
+        </figure>
+      </section>
+  </body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
