@@ -1,0 +1,23 @@
+{
+  "name": "hortonhexa",
+  "version": "1.0.0",
+  "description": "A birthday surprise website with interactive elements",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Anish908/hortonhexa.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Anish908/hortonhexa/issues"
+  },
+  "homepage": "https://github.com/Anish908/hortonhexa#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
